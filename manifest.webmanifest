@@ -1,8 +1,8 @@
 {
   "name": "Katman Studio",
   "short_name": "Katman",
-  "description": "Çekim fikri, kamera kılavuzu, katmanlı düzenleme ve kesintisiz karusel.",
-  "lang": "tr",
+  "description": "Shot ideas, camera guide, layered editing and seamless carousels.",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
