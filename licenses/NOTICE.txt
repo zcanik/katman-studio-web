@@ -1,0 +1,17 @@
+Katman Studio — on-device photo suggestions
+
+This distribution includes a modified feature extractor from Ross Wightman's
+PyTorch Image Models (timm), mobilenetv3_large_100.ra_in1k.
+Original implementation copyright 2019 Ross Wightman.
+The model is licensed under the Apache License, Version 2.0.
+See Apache-2.0.txt in this directory.
+
+Model card: https://huggingface.co/timm/mobilenetv3_large_100.ra_in1k
+Checkpoint listed by timm 1.0.32 in timm/models/mobilenetv3.py:
+https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-weights/mobilenetv3_large_100_ra-f55367f5.pth
+Original SHA-256: f55367f56f62fa6115a03033835fd60ef3094a1e0fdce6f38a5c97cbab27295f
+
+Katman Studio modifications: removed the classification head, fused batch
+normalization, quantized convolution weights to signed 8-bit values and
+added 12 normalized ridge classifier vectors fitted on Katman Studio samples.
+The original model publisher does not endorse Katman Studio.
